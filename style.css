@@ -1,0 +1,20 @@
+:root{--bg:#efe6d0;--ink:#2a2418;--card:#fbf5e6;--accent:#b5472a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14120d;--ink:#f1e8d0;--card:#26211a;--accent:#e0763f}}
+:root[data-theme="dark"]{--bg:#14120d;--ink:#f1e8d0;--card:#26211a;--accent:#e0763f}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;user-select:none;-webkit-user-select:none;touch-action:none}
+h1{margin:0;font-size:1.4rem}
+.hud{display:flex;justify-content:space-between;width:100%;max-width:480px;font-size:1.05rem}
+.wrap{position:relative;width:100%;max-width:480px;aspect-ratio:3/4;max-height:72vh;margin:0 auto}
+.wrap canvas{width:100%;height:100%;display:block;border-radius:10px;border:2px solid var(--ink);touch-action:none}
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35);border-radius:10px}
+.overlay.hide{display:none}
+.panel{background:var(--card);color:var(--ink);padding:18px 22px;border-radius:10px;border:2px solid var(--ink);max-width:90%;text-align:center}
+.panel h2{margin:0 0 6px;font-size:1.4rem}
+.panel p{margin:4px 0;font-size:.95rem;line-height:1.4}
+button{font:inherit;font-size:1rem;padding:10px 22px;border-radius:8px;border:2px solid var(--ink);background:var(--accent);color:#fff;cursor:pointer;margin-top:8px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hint{font-size:.85rem;opacity:.75;margin:0;text-align:center}
+.panel{max-height:94%;overflow:auto}.sec{font-weight:bold;margin:10px 0 4px;font-size:.95rem;text-align:left}.row{display:flex;gap:6px}.row button,.item button{margin:0;padding:6px 8px;font-size:.85rem;background:var(--card);color:var(--ink)}.row button{flex:1}.row button.on{background:var(--accent);color:#fff}.item{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;font-size:.85rem;margin:4px 0}.item small{display:block;opacity:.75}.item button{white-space:nowrap}.item button:disabled{opacity:.45;cursor:not-allowed}.wal{font-size:1rem;margin-top:4px}

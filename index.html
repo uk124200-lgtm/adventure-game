@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Temple Dash 3D</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>Temple Dash 3D</h1>
+<div class="hud"><span>Distance: <b id="score">0</b> m</span><span>Coins: <b id="coins">0</b></span><span>Best: <b id="best">0</b> m</span></div>
+<div class="wrap" id="wrap">
+  <div class="overlay" id="ov"><div class="panel">
+    <h2 id="ovTitle">Escape the ruins</h2>
+    <p id="ovText">Dodge stone blocks, jump low walls, slide under beams, and grab gold.</p>
+    <p class="hint">Left / Right to switch lanes &middot; Up / Space to jump &middot; Down to slide</p>
+    <p class="hint">On touch: swipe left, right, up or down</p>
+    <div class='wal'>Your coins: <b id='wal'>0</b></div><div class='sec'>Character</div><div class='row' id='chRow'></div><div class='sec'>Map</div><div class='row' id='mapRow'></div><div class='sec'>Super boosters (used automatically on your next run)</div><div id='shop'></div><button id="go">Start running</button>
+  </div></div>
+</div>
+<p class="hint">Speed climbs the farther you run.</p>
+<script src="js/three.min.js"></script>
+<script>if(typeof THREE==="undefined"){document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')}</script>
+<script src="js/game.js"></script>
+</body>
+</html>
